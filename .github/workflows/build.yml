@@ -30,3 +30,8 @@ jobs:
         with:
           name: Build Output
           path: ${{ steps.build.outputs.build-output }}
+      - uses: geode-sdk/build-geode-mod@main
+        with:
+          path: auto-deco
+          combine: true
+          target: ${{ matrix.config.target }}
