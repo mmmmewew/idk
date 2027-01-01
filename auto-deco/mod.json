@@ -1,0 +1,33 @@
+{
+  "geode": "6.2.1",
+  "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+  "id": "autodeco.smartdeco",
+  "name": "Smart Auto Deco",
+  "version": "v1.0.0",
+  "developer": "autodeco",
+  "description": "Rule-based auto deco with style presets and an AI chat box",
+  "settings": {
+    "ai-provider": {
+      "type": "string", "name": "AI provider", "default": "anthropic",
+      "one-of": ["anthropic", "openai"],
+      "description": "openai also works with other OpenAI-compatible services"
+    },
+    "ai-key": {
+      "type": "string", "name": "AI API key", "default": "",
+      "description": "Stored as plain text on this device and sent only to the AI URL below. Leave empty for offline commands."
+    },
+    "ai-model": { "type": "string", "name": "AI model", "default": "claude-haiku-5-5" },
+    "ai-url": {
+      "type": "string", "name": "AI URL", "default": "",
+      "description": "Leave empty for the provider's official address"
+    },
+    "color-channel": {
+      "type": "int", "name": "First color channel", "default": 900, "min": 1, "max": 990,
+      "description": "The mod uses 5 channels starting here. Pick unused ones."
+    },
+    "marker-group": {
+      "type": "int", "name": "Marker group", "default": 9999, "min": 1, "max": 9999,
+      "description": "Group used to find and remove the mod's own objects. Don't use it for anything else."
+    }
+  }
+}
